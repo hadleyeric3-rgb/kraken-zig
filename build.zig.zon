@@ -1,0 +1,16 @@
+
+.{
+    .name = .kraken_zig,
+    .version = "0.1.0",
+    .fingerprint = 0x52f2453a6a31b2c7,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "config",
+        "tests",
+        "README.md",
+    },
+}

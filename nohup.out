@@ -1,0 +1,51 @@
+build.zig:17:8: error: no field or member function named 'linkLibC' in 'Build.Step.Compile'
+    exe.linkLibC();
+    ~~~^~~~~~~~~
+/data/data/com.termux/files/usr/lib/zig/lib/std/Build/Step/Compile.zig:1:1: note: struct declared here
+const Compile = @This();
+^~~~~
+build.zig:17:8: note: method invocation only supports up to one level of implicit pointer dereferencing
+build.zig:17:8: note: use '.*' to dereference pointer
+referenced by:
+    runPackageScript [inlined]: /data/data/com.termux/files/usr/lib/zig/lib/std/Build.zig:2156:50
+    main: /data/data/com.termux/files/usr/lib/zig/lib/compiler/configurer.zig:138:29
+    4 reference(s) hidden; use '-freference-trace=6' to see all references
+install
++- install kraken-zig
+   +- compile exe kraken-zig debug native failure
+error: error: failed to find libc installation: LibCRuntimeNotFound
+       
+error: process exited with code 1
+failed command: /data/data/com.termux/files/usr/lib/zig/zig build-exe -I/data/data/com.termux/files/usr/include -L/data/data/com.termux/files/usr/lib -lwebsockets -Odebug -Mroot=src/main.zig -lc --cache-dir .zig-cache --global-cache-dir /data/data/com.termux/files/home/.cache/zig --build-root . --name kraken-zig --zig-lib-dir /data/data/com.termux/files/usr/lib/zig/lib/ --listen=-
+
+Build Summary: 0/3 steps succeeded (1 failed)
+install transitive failure
++- install kraken-zig transitive failure
+   +- compile exe kraken-zig debug native failure
+
+install
++- install kraken-zig
+   +- compile exe kraken-zig debug native failure
+error: error: failed to find libc installation: LibCRuntimeNotFound
+       
+error: process exited with code 1
+failed command: /data/data/com.termux/files/usr/lib/zig/zig build-exe -I/data/data/com.termux/files/usr/include -L/data/data/com.termux/files/usr/lib -lwebsockets -Odebug -Mroot=src/main.zig -lc --cache-dir .zig-cache --global-cache-dir /data/data/com.termux/files/home/.cache/zig --build-root . --name kraken-zig --zig-lib-dir /data/data/com.termux/files/usr/lib/zig/lib/ --listen=-
+
+Build Summary: 0/3 steps succeeded (1 failed)
+install transitive failure
++- install kraken-zig transitive failure
+   +- compile exe kraken-zig debug native failure
+
+install
++- install kraken-zig
+   +- compile exe kraken-zig debug native failure
+error: error: failed to find libc installation: LibCRuntimeNotFound
+       
+error: process exited with code 1
+failed command: /data/data/com.termux/files/usr/lib/zig/zig build-exe -I/data/data/com.termux/files/usr/include -L/data/data/com.termux/files/usr/lib -lwebsockets -Odebug -Mroot=src/main.zig -lc --cache-dir .zig-cache --global-cache-dir /data/data/com.termux/files/home/.cache/zig --build-root . --name kraken-zig --zig-lib-dir /data/data/com.termux/files/usr/lib/zig/lib/ --listen=-
+
+Build Summary: 0/3 steps succeeded (1 failed)
+install transitive failure
++- install kraken-zig transitive failure
+   +- compile exe kraken-zig debug native failure
+
